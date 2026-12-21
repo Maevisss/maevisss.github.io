@@ -1,4 +1,8 @@
 # maevisss.github.io
  
-The website of "Schwarzfuchs" hosted on GitHub pages.
-https://home.schwarzfuchsbau.de
+Website von Schwarzfuchs.
+Handarbeit unterstützt von Lokaler AI (ich kann kein Design...).
+
+Keine Künstler oder die Natur sind hierbei zu schaden gekommen.
+
+https://schwarzfuchsbau.de
